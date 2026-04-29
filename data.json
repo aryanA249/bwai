@@ -1,0 +1,104 @@
+{
+  "about": "I am Aryan Sharma — systems architect, protocol analyst, digital engineer. I move through code like signal through fiber: efficient, intentional, and invisible unless I want to be seen. My craft spans cybersecurity, DevOps, fullstack development, and AI. I dissect systems, engineer pipelines, and secure networks with precision. I’m currently expanding a 31-page academic assignment to a 50-page IEEE-compliant artifact. Studying Azure AD, RBAC, and identity frameworks—refining access control like sculpting firewalls from thought. Discipline is structure. Drive is systemic. Mindset is asymmetrical. I’m not here to compete. I’m here to operate, execute, and leave trace only where I choose.",
+  "skills": [
+    {
+      "category": "Linux / OS Management",
+      "icon": "Terminal",
+      "items": [
+        { "name": "Bash Scripting", "details": "Automation & shell engineering" },
+        { "name": "Package Managers", "details": "APT, YUM, Pacman expert" },
+        { "name": "Virtualization", "details": "VMware, VirtualBox, Proxmox" },
+        { "name": "Networking", "details": "SSH, TCP/IP, DNS, VPN tunnels" }
+      ]
+    },
+    {
+      "category": "Cybersecurity",
+      "icon": "Shield",
+      "items": [
+        { "name": "Encryption", "details": "AES, RSA, ECC mechanisms" },
+        { "name": "Access Control", "details": "RBAC, ABAC, Azure AD Identity" },
+        { "name": "Firewalls", "details": "Network segmentation & intrusion detection" }
+      ]
+    },
+    {
+      "category": "DevOps",
+      "icon": "Settings",
+      "items": [
+        { "name": "CI/CD", "details": "GitHub Actions, Jenkins Automation" },
+        { "name": "Infrastructure", "details": "Docker, Kubernetes Orchestration" },
+        { "name": "Automation", "details": "Bash Scripting, Linux System Admin" }
+      ]
+    },
+    {
+      "category": "Fullstack",
+      "icon": "Globe",
+      "items": [
+        { "name": "Frontend", "details": "React, Tailwind, Modern JS" },
+        { "name": "Backend", "details": "Flask, Django, High-perf APIs" },
+        { "name": "Markup", "details": "Advanced HTML5 & CSS Architecture" }
+      ]
+    },
+    {
+      "category": "AI / ML",
+      "icon": "Cpu",
+      "items": [
+        { "name": "LLMs", "details": "Prompt Engineering, Model Fine-tuning" },
+        { "name": "Integration", "details": "HuggingFace, OpenAI SDKs" }
+      ]
+    },
+    {
+      "category": "Tools & Utilities",
+      "icon": "Layers",
+      "items": [
+        { "name": "Streamlit", "details": "Data-driven UI frameworks" },
+        { "name": "Gradio", "details": "Rapid prototype interfaces" },
+        { "name": "Git", "details": "Version control & collaboration" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Spike",
+      "description": "Chatbot styled as a spacefaring companion, navigating the latent space of LLMs with elegance and utility.",
+      "tech": ["Python", "Gradio", "HuggingFace", "OpenAI"],
+      "github": "https://github.com/aryansmasher/spike",
+      "animation": "blink"
+    },
+    {
+      "title": "DockerMenu",
+      "description": "Streamlit-powered orchestration interface to visualize and manage containerized environments with precision.",
+      "tech": ["Docker", "Python", "Streamlit", "System API"],
+      "github": "https://github.com/aryansmasher/Dockermenu",
+      "animation": "rotate"
+    },
+    {
+      "title": "CI/CD Pipeline",
+      "description": "Jenkins-based deployment architecture for Flask APIs, automating the journey from commit to production.",
+      "tech": ["Flask", "Linux", "Jenkins", "GitHub CLI"],
+      "github": "https://github.com/aryansmasher/devops_project_1",
+      "animation": "pipeline"
+    }
+  ],
+  "certs": [
+    { "name": "Azure Identity Fundamentals", "issuer": "Microsoft", "link": "#" },
+    { "name": "Cybersecurity Specialist", "issuer": "CompTIA", "link": "#" },
+    { "name": "Fullstack Engineering Log", "issuer": "Dev Archive", "link": "#" }
+  ],
+  "blog": [
+    {
+      "title": "The Entropy of Code",
+      "date": "2026.04.12",
+      "excerpt": "Observations on the decaying nature of complex legacy systems and the struggle to maintain order in the digital void."
+    },
+    {
+      "title": "Debugging the Soul",
+      "date": "2026.03.28",
+      "excerpt": "A philosophical inquiry into the parallels between system architecture and human consciousness."
+    },
+    {
+      "title": "Secure Protocols in a Lawless Space",
+      "date": "2026.02.15",
+      "excerpt": "Navigating the grey areas of cybersecurity where laws fail but protocols persist."
+    }
+  ]
+}

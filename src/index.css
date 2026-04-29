@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-space: "Space Grotesk", sans-serif;
+  
+  --color-cyber-black: #000000;
+  --color-cyber-grey: #303030;
+  --color-cyber-silver: #C0C0C0;
+  
+  --animate-scanline: scanline 8s linear infinite;
+  --animate-pulse-flicker: pulse-flicker 4s ease-in-out infinite;
+  --animate-float: float 20s ease-in-out infinite;
+  --animate-drift: drift 60s linear infinite;
+  --animate-glitch-bg: glitch-bg 15s linear infinite;
+  --animate-parallax-1: parallax 100s linear infinite;
+  --animate-parallax-2: parallax 150s linear infinite;
+  --animate-parallax-3: parallax 200s linear infinite;
+  --animate-nebula-sway: nebula-sway 30s ease-in-out infinite;
+  --animate-swirl: swirl 120s linear infinite;
+}
+
+@keyframes nebula-sway {
+  0%, 100% { transform: scale(1) translate(0, 0); opacity: 0.15; }
+  50% { transform: scale(1.1) translate(20px, -10px); opacity: 0.25; }
+}
+
+@keyframes swirl {
+  from { transform: rotate(0deg) scale(1); }
+  to { transform: rotate(360deg) scale(1.2); }
+}
+
+@keyframes glitch-bg {
+  0%, 94%, 96%, 98%, 100% { transform: scale(1) translate(0); filter: hue-rotate(0deg); }
+  95% { transform: scale(1.02) translate(5px, -5px); filter: hue-rotate(90deg); }
+  97% { transform: scale(0.98) translate(-5px, 5px); filter: hue-rotate(-90deg); }
+  99% { transform: scale(1.05) translate(0); filter: brightness(2); }
+}
+
+@keyframes parallax {
+  from { transform: translateY(0); }
+  to { transform: translateY(-1000px); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-20px) translateX(10px); }
+}
+
+@keyframes drift {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+@keyframes pulse-flicker {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.3; }
+  75% { opacity: 0.2; }
+}
+
+:root {
+  background-color: var(--color-cyber-black);
+  color: var(--color-cyber-silver);
+  font-family: var(--font-space);
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: var(--color-cyber-silver);
+  color: var(--color-cyber-black);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cyber-black);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-cyber-grey);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cyber-silver);
+}
+
+.cyber-glow {
+  text-shadow: 0 0 10px rgba(192, 192, 192, 0.5);
+}
+
+.cyber-border {
+  border: 1px solid rgba(192, 192, 192, 0.2);
+}
+
+.cyber-card {
+  background: rgba(48, 48, 48, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(192, 192, 192, 0.1);
+  transition: all 0.3s ease;
+}
+
+.cyber-card:hover {
+  border: 1px solid rgba(192, 192, 192, 0.5);
+  box-shadow: 0 0 20px rgba(192, 192, 192, 0.1);
+}
+
+.glitch {
+  position: relative;
+  animation: glitch 1s linear infinite;
+}
+
+@keyframes glitch {
+  2%, 64% { transform: translate(2px, 0) skew(0deg); }
+  4%, 60% { transform: translate(-2px, 0) skew(0deg); }
+  62% { transform: translate(0, 0) skew(5deg); }
+}
+
+.glitch:before, .glitch:after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+}
+
+.glitch:before {
+  animation: glitchTop 1s linear infinite;
+  clip-path: polygon(0 0, 100% 0, 100% 33%, 0 33%);
+  -webkit-clip-path: polygon(0 0, 100% 0, 100% 33%, 0 33%);
+}
+
+@keyframes glitchTop {
+  2%, 64% { transform: translate(2px, -2px); }
+  4%, 60% { transform: translate(-2px, 2px); }
+  62% { transform: translate(13px, -1px) skew(-13deg); }
+}
+
+.glitch:after {
+  animation: glitchBot 1.5s linear infinite;
+  clip-path: polygon(0 67%, 100% 67%, 100% 100%, 0 100%);
+  -webkit-clip-path: polygon(0 67%, 100% 67%, 100% 100%, 0 100%);
+}
+
+@keyframes glitchBot {
+  2%, 64% { transform: translate(-2px, 0); }
+  4%, 60% { transform: translate(-2px, 0); }
+  62% { transform: translate(-22px, 5px) skew(21deg); }
+}
